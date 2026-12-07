@@ -4,11 +4,11 @@ cask "magpie-cli" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.1.4916"
-  sha256 arm:          "1701dacf310a6acb04b84be135ef949e9b1026f9413273247c3fe1da95f3c0cf",
-         intel:        "576f25e8de7ce389d7edab4a7537236c7eb997f4ed479ecb3f518fc8e2cf10bb",
-         arm64_linux:  "3c51ddf73e67b275222ac1c2995cb88a4be9f740e8ce244077380e5f4e0b5f3e",
-         x86_64_linux: "c2d1b2a4d376442eb6988324cec7b5796a373fd64507d2ac1c30b741eb313732"
+  version "0.1.5560"
+  sha256 arm:          "e01c56723db4ac995c971294e0ab830ed93f91c21f841d452dbf16f79fc065e9",
+         intel:        "117fcb23250f86f0e4f6f5674e17a2f43540a605fe08c2db955df3c3acc56872",
+         arm64_linux:  "aa5147f6bff278c24d1c3211005553a85b108152683e8c948777b5d8af031193",
+         x86_64_linux: "125ffb8bdc33ec75baceedd240d5e82dd6d2afc387b89558be193562772d825e"
 
   on_macos do
     depends_on macos: :monterey
@@ -26,7 +26,10 @@ cask "magpie-cli" do
     end
   end
 
-  conflicts_with cask: ["magpie-cli@daily", "magpie-cli@latest"]
+  conflicts_with cask: [
+    "magpie-cli@daily",
+    "magpie-cli@latest",
+  ]
   container type: :naked
 
   rename "magpie-cli-#{os}-#{arch}", "magpie"
