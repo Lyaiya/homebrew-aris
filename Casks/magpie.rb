@@ -1,9 +1,9 @@
 cask "magpie" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.4916"
-  sha256 arm:   "c87c4e131951a0770b190f566051c747d8abbec7309ed81d0f5e1a923272532e",
-         intel: "a9c86b693858dc9b397b158255b4246b44a4d2ad1ec5da65967a27eb96d43d68"
+  version "0.1.5560"
+  sha256 arm:   "8ac684dc863e87de2eb91e723adfba4f254a8581a247b98ce2355c4f790b576e",
+         intel: "df223fdda03e17780035158eafa093e0599d6b5d2f0752e84669a0acd4e591b5"
 
   url "https://usemagpie.ai/files/v#{version}/magpie-darwin-#{arch}.zip"
   name "magpie"
@@ -18,7 +18,10 @@ cask "magpie" do
   end
 
   auto_updates true
-  conflicts_with cask: ["magpie@daily", "magpie@latest"]
+  conflicts_with cask: [
+    "magpie@daily",
+    "magpie@latest",
+  ]
   depends_on macos: :monterey
 
   app "magpie.app"
