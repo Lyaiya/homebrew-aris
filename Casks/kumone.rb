@@ -6,7 +6,7 @@ cask "kumone" do
 
   url "https://github.com/missuo/kumone/releases/download/v#{version}/Kumone-#{version}.zip"
   name "Kumone"
-  desc "Native client for NetEase Cloud Music"
+  desc "A native music player for macOS and iOS"
   homepage "https://github.com/missuo/kumone"
 
   livecheck do
