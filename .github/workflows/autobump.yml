@@ -31,28 +31,30 @@ jobs:
         with:
           username: github-actions[bot]
 
-      - name: Bump casks
+      - name: Bump packages
         working-directory: ${{ steps.set-up-homebrew.outputs.repository-path }}
         env:
           TAP_NAME: ${{ steps.set-up-homebrew.outputs.tap-name }}
         run: |
           updates=$(
-            brew livecheck --cask --json --newer-only --full-name --tap="$TAP_NAME" |
+            brew livecheck --json --newer-only --full-name --tap="$TAP_NAME" |
               jq -r '
                 .[] | select(.version.outdated == true) |
-                [.cask, .version.latest] | @tsv
+                if .cask then ["cask", .cask, .version.latest]
+                else ["formula", .formula, .version.latest]
+                end | @tsv
               '
           )
           [[ -n "$updates" ]] || exit 0
 
-          while IFS=$'\t' read -r package version
+          while IFS=$'\t' read -r kind package version
           do
-            cask_name="${package##*/}"
-            # Skip audits on Linux because DMG extraction requires macOS hdiutil.
-            brew bump-cask-pr --write-only --no-audit --version="$version" "$package"
-            git add -- "Casks/${cask_name}.rb"
+            package_path=$(brew edit --print-path "--$kind" "$package")
+            # Cask audits can require macOS tools such as hdiutil.
+            brew "bump-$kind-pr" --write-only --no-audit --version="$version" "$package"
+            git add -- "$package_path"
             if ! git diff --cached --quiet; then
-              git commit -m "build(${cask_name}): bump to ${version}"
+              git commit -m "build(${package##*/}): bump to ${version}"
             fi
           done <<< "$updates"
 
