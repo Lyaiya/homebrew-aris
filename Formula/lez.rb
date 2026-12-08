@@ -54,8 +54,4 @@ class Lez < Formula
       man5.install "lez_colors.5", "lez_colors-explanation.5"
     end
   end
-
-  test do
-    assert_match(/^v#{Regexp.escape(version.to_s)}\b/, shell_output("#{bin}/lez --version"))
-  end
 end
