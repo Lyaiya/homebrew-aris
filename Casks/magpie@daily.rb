@@ -1,9 +1,9 @@
 cask "magpie@daily" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.6250"
-  sha256 arm:   "7a215970f992818c71777aa68b8ec603dfd4ca109932942c6e1d168238ae1187",
-         intel: "d8b233e50c453a922d3eb10b19171254ee00d78e089846b76e7aeeee83ec1a71"
+  version "0.1.6366"
+  sha256 arm:   "1c64939a4c1e6131766bf7f2d7aae4045b53fbef94a17854f875ce7114eaf5fb",
+         intel: "8cae393e85e0f5ec096059f8429c85459545d584ebfa6658d60edc3d41eb51e6"
 
   url "https://usemagpie.ai/files/v#{version}/magpie-darwin-#{arch}.zip"
   name "magpie"
