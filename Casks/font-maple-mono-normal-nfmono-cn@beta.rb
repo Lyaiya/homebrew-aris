@@ -2,9 +2,9 @@
 
 cask "font-maple-mono-normal-nfmono-cn@beta" do
   version "8.0-beta.4"
-  sha256 "dd413d4cd58ced286e14dd125ed2f7e5e9d1a27659bd3d1b8a01d0ac5b3506d4"
+  sha256 "4d5a6eb45514524634fb4bce35846a2143e18b8d956a77481f1a9c5433c10555"
 
-  url "https://github.com/Lyaiya/build-aris/releases/download/maple-font/maple-mono-normal-nfmono-cn-beta-v#{version}.zip"
+  url "https://github.com/Lyaiya/build-aris/releases/download/maple-font/maple-mono-normal-nfmono-cn-unhinted-beta-v#{version}.zip"
   name "Maple Mono Normal NFMono CN"
   desc "Coding font with conventional forms, CJK characters and Nerd Fonts Mono icons"
   homepage "https://font.subf.dev/en/"
@@ -12,11 +12,9 @@ cask "font-maple-mono-normal-nfmono-cn@beta" do
   livecheck do
     url "https://github.com/Lyaiya/build-aris/releases/download/maple-font/latest.json"
     strategy :json do |json|
-      json.dig("maple-mono-normal-nfmono-cn-beta", "version")&.delete_prefix("v")
+      json.dig("maple-mono-normal-nfmono-cn-unhinted-beta", "version")&.delete_prefix("v")
     end
   end
-
-  conflicts_with cask: "font-maple-mono-normal-nfmono-cn-unhinted@beta"
 
   font "MapleMonoNormal-NFM-CN-Bold.ttf"
   font "MapleMonoNormal-NFM-CN-BoldItalic.ttf"
