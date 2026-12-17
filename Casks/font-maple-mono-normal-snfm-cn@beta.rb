@@ -2,7 +2,7 @@
 
 cask "font-maple-mono-normal-snfm-cn@beta" do
   version "8.0-beta.4"
-  sha256 "6db3679e216924e888be6e762865f8b3a0f38ed6feb15b14781e50fe3d393739"
+  sha256 "9d26efc3e9a27284cf1fa1f02888251e1e98106260a87eb89e705cf9f6c2e96a"
 
   url "https://github.com/Lyaiya/build-aris/releases/download/maple-font/maple-mono-normal-snfm-cn-unhinted-beta-v#{version}.zip"
   name "Maple Mono Normal SNFM CN"
