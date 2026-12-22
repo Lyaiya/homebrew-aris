@@ -3,8 +3,8 @@
 class Lez < Formula
   desc "Modern, fast, and feature-rich replacement for ls"
   homepage "https://github.com/fxrdhan/lez"
-  url "https://github.com/fxrdhan/lez/releases/download/v0.31.0/lez_aarch64-apple-darwin.tar.gz"
-  sha256 "09743a0c66a383445d72998c7be4c57030d2f46598c6a4cc3ec17f37e3f23445"
+  url "https://github.com/fxrdhan/lez/releases/download/v0.32.0/lez_aarch64-apple-darwin.tar.gz"
+  sha256 "4dfba40611095bfc88df68b6edf01bd18bd615fdf4aab6a04fabfdcf2518a4e6"
   license "EUPL-1.2"
 
   livecheck do
@@ -17,8 +17,8 @@ class Lez < Formula
   depends_on :macos
 
   resource "completions" do
-    url "https://github.com/fxrdhan/lez/releases/download/v0.31.0/completions-v0.31.0.tar.gz"
-    sha256 "b70328880aabab6e4fc76133dda98bb7651a9830a1fe48760a8a2c63b70e7926"
+    url "https://github.com/fxrdhan/lez/releases/download/v0.32.0/completions-v0.32.0.tar.gz"
+    sha256 "2e64a8d777b5fa61e38214b0f2716ed334fbb4b51ba6c6daa2a9fc0efb4dd0ab"
 
     livecheck do
       formula :parent
@@ -26,8 +26,8 @@ class Lez < Formula
   end
 
   resource "man" do
-    url "https://github.com/fxrdhan/lez/releases/download/v0.31.0/man-v0.31.0.tar.gz"
-    sha256 "7c8e5d40d378c98ca5ad0ba9296372e9fabf19b2bd2898ef8b2e97641410afc4"
+    url "https://github.com/fxrdhan/lez/releases/download/v0.32.0/man-v0.32.0.tar.gz"
+    sha256 "71be634b7b920d37c377988e90433b66518c39a5bf4f6dafd74ddb481a6cc591"
 
     livecheck do
       formula :parent
