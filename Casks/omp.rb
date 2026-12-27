@@ -4,11 +4,11 @@ cask "omp" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "19.8.14"
-  sha256 arm:          "47c2af460568b8cab892eae098e7580044b381178ff5e7bf6176e1ae2679dc8d",
-         intel:        "0c148e2de214f04cf3396e202ef3ba41c83b348796ce976ac96d07899d71c385",
-         arm64_linux:  "443d295404a20375635343310c8d74aa1edb95f807e10b70ff26416da48a2432",
-         x86_64_linux: "91383cac9bee60ff5c4c8434a4121766828c4b1e2639c5ef4e0a85637c6a725a"
+  version "19.8.15"
+  sha256 arm:          "248c61b5bb3945ded2bfaff37756dbcbd454532b5ccd2150d0c9248c5fe1a19f",
+         intel:        "29d9432bb19aabbf037247552894248057bd0da875f2a98190a38832f34b17ce",
+         arm64_linux:  "e5138fbdd53e5c2a2111fe041ee80d3ab764aa31f79322c5c3f5caf97c2cc933",
+         x86_64_linux: "22128f20eaf1b28b6970877548485120ce33061d40ef842622f4d532785d0b4e"
 
   url "https://github.com/can1357/oh-my-pi/releases/download/v#{version}/omp-#{os}-#{arch}"
   name "Oh My Pi"
