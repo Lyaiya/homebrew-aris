@@ -24,10 +24,10 @@ jobs:
     steps:
       - name: Set up Homebrew
         id: set-up-homebrew
-        uses: Homebrew/actions/setup-homebrew@9938643fc0d849caeb9950072e7d54294e160eb2 # 2026.12.14.1
+        uses: Homebrew/actions/setup-homebrew@8cb84bb24421587dec8b6428eaff69339e71b29c # 2026.12.28.1
 
       - name: Set up git
-        uses: Homebrew/actions/git-user-config@9938643fc0d849caeb9950072e7d54294e160eb2 # 2026.12.14.1
+        uses: Homebrew/actions/git-user-config@8cb84bb24421587dec8b6428eaff69339e71b29c # 2026.12.28.1
         with:
           username: github-actions[bot]
 
@@ -59,7 +59,7 @@ jobs:
           done <<< "$updates"
 
       - name: Push commits
-        uses: Homebrew/actions/git-try-push@9938643fc0d849caeb9950072e7d54294e160eb2 # 2026.12.14.1
+        uses: Homebrew/actions/git-try-push@8cb84bb24421587dec8b6428eaff69339e71b29c # 2026.12.28.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           directory: ${{ steps.set-up-homebrew.outputs.repository-path }}
