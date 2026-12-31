@@ -3,9 +3,9 @@
 cask "tty7@nightly" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "26.10.1-nightly.202612242221"
-  sha256 arm:   "5f3293cdfd8ba6b791f91dfcbaddb2987b38547a41904e2e9760cb56981727f5",
-         intel: "f446c80c430b5db91004ae6654fe1cb36579c6b6e5315beda4102c6be4c232c9"
+  version "26.10.1-nightly.202612310143"
+  sha256 arm:   "8a20882ce3c894cc26fcf5f0864309c7ab8749b819d9ee2052b1ba85b0d964f8",
+         intel: "1f97b107d8b0b61312d6070601a9b8e311d4a52edea60443d122fe7ed1c496a7"
 
   url "https://github.com/l0ng-ai/tty7/releases/download/nightly/tty7-#{version}-macos-#{arch}.dmg"
   name "tty7"
