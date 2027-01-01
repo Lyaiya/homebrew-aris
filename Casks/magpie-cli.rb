@@ -4,11 +4,11 @@ cask "magpie-cli" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.1.8119"
-  sha256 arm:          "f32486387e02cb6caf992c77c246b89fa53c023f59ae1f8935249a9820386bd2",
-         intel:        "c437da31c32ae13bd96317b483da714047fdb2f7fbc88d567000000e251e37b4",
-         arm64_linux:  "a71624965f428a87ddf66f01f75cd4e97033424fca52921937c744ec496fd6d7",
-         x86_64_linux: "d3bd573d28eae68e709a5df3f63dc7113012ea40182630606fbdcefaad1098ba"
+  version "0.1.8170"
+  sha256 arm:          "0b468c7c442d5dd20078ae8ca73bcb3f59db2e382b6e01ff5880fbd00b61f7e6",
+         intel:        "4d3485bea2db061e679a538d3c71f374be51b6eee512ee7e4fe51b0f548e695f",
+         arm64_linux:  "8c27872c5c249b58b86a3a4f5672fd257f4d2d1f02deae6ce0bb7b178f216972",
+         x86_64_linux: "32afd3060fdd425564e1799d050a8f7ba7f8843974d422a1139cb550d604be6a"
 
   on_macos do
     depends_on macos: :monterey
